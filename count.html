@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    label, input, button{
+        font-size: 25px;
+        margin: 10px;
+    }
+    body{
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    </style>
+</head>
+<body>
+    <div>
+        <div><label for="son1">Son1</label></div>
+        <div><input type="number" name="" id="son1"></div>
+        <div><label for="son2">Son2</label></div>
+        <div><input type="number" name="" id="son2"></div>
+        <div><button class="btn" onclick="hisobla()">Hisobla</button></div>
+        <h1 class="natija"></h1>
+    </div>
+    <script>
+        function hisobla() {
+            let son1=document.querySelector("#son1").value;
+            let son2=document.querySelector("#son2").value;
+            let natija=Number(son1)+Number(son2)
+            document.querySelector(".natija").innerHTML="Result: "+natija
+        }
+    </script>
+</body>
+</html>
